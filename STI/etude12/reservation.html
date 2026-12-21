@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Réservation</title>
+
+</head>
+<body>
+<form >
+<table>
+  <caption>Réservation d'un instrument</caption>
+  <tr><td>Code membre</td><td><input type="text" id="code"></td></tr>
+  <tr><td>Instrument</td><td>
+    <select id="instrument" >
+      <option value="">Choisir un instrument</option>
+      <option value="J001">Jumelles astronomiques(8 DT)</option>
+      <option value="T001">Lunette astronomique(15 DT)</option>
+      <option value="C001">Caméra planétaire(20 DT)</option>
+    </select></td></tr>
+  <tr><td>Date de réservation</td><td><input type="date" id="dateRes" ></td></tr>
+  <tr><td>Date de retour</td><td><input type="date" id="dateRet"></td></tr>
+  <tr><td>
+    <video id="v" width="240" controls hidden></video><br>
+    <p id="msg"></p></td></tr>
+    <tr><td></td><td><input type="submit" value="Valider"> 
+      <input type="reset" value="Annuler"></td></tr>
+</table>
+</form>
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Recommander ou signaler un instrument</title>
+
+</head>
+<body>
+<form >
+<table>
+  <caption>Recommander ou signaler un instrument</caption>
+  <tr><td><label for="email">Vous (email) :</label></td>
+      <td><input type="email" name="email" id="email" required></td></tr>
+  <tr><td><label for="refInstrument">Instrument concerné :</label></td>
+      <td><input type="text" name="refInstrument" id="refInstrument"></td></tr>
+  <tr><td><label>Action :</label></td>
+      <td><input type="radio" name="RS" id="R" value="R" >Recommander
+          <input type="radio" name="RS" id="S" value="S" >Signaler</td></tr>
+  <tr><td><label for="motif">Motif du signalement :</label></td>
+      <td><select id="motif" name="motif">
+            <option value="">Sélectionnez un motif</option>
+            <option value="endommage">Instrument endommagé</option>
+            <option value="lentille">Lentille sale ou rayée</option>
+            <option value="incomplet">Matériel incomplet</option>
+          </select></td></tr>
+  <tr><td><label for="description">Description détaillée :</label></td>
+      <td><textarea id="description" name="description" rows="4" cols="30" placeholder="Expliquez en détail pourquoi vous recommandez / signalez cet instrument..."></textarea></td></tr>
+  <tr><td></td>
+      <td><input type="submit" value="Envoyer" id="btn_submit" disabled>
+          <input type="reset" value="Annuler"></td></tr>
+</table>
+</form>
+</body>
+</html>

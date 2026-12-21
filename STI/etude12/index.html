@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="mesStyles.css">
+    <script src="script.js"></script>
+    <title>Document</title>
+</head>
+<body onload="demarrer();change()">
+    <header>
+        <h1>Club AstroNuit</h1>
+    </header>
+    <nav>
+            <a href="connexion.html" target="frame">Se connecter</a>
+            <a href="avis.html" target="frame">Avis</a>
+    </nav>
+    <section>
+        <iframe src="connexion.html" frameborder="0" name="frame"></iframe>
+    </section>
+    <aside>
+        <img src="" alt="" width="20px" height="20px" id="a">
+        <br>
+        <output>astres possible: lune saturne nebuleuse mars jupiter</output>
+        <input type="text" name="" id="inp" onchange="deviner()" >
+        <br>
+        <output id="out"></output>
+    </aside>
+    <footer>
+        <address>4SI -  <span id="m">Mois annees</span></address>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,62 @@
+body, body#accueil { background-color: #9caf9f; color: #1f2b22; }
+header, nav, footer, aside, table {  text-align: center; padding: 8px; border: 1px solid #465783; background-color: #202e55; color: #f6d98b; background-color: #e3eadf; color: #1f2b22; }
+h1, caption, #out, nav a { color: #6b5200; }
+h1{
+  transition-duration: 3s;
+  transition-property: all;
+}
+h1:hover{
+  transform:translate(-50px) rotate(-8deg);
+}
+nav a {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: 0.5s;
+}
+
+nav a:hover {
+  background: linear-gradient(135deg, #b8860b, #ffd700, #daa520);
+  color: #1a1a1a;
+  box-shadow: 0 0 10px #d4af37;
+}
+
+nav a:active {
+  background: #b8860b;
+}
+section { float: left; width: 70%; height: 600px; }
+
+iframe { width: 100%; height: 600px;  }
+
+aside {
+  float: right;
+  width: 25%;
+  height: 600px;
+
+  text-align: center;
+
+}
+footer { clear: both; }
+iframe { width: 100%; height: 600px; border: 1px solid #465783; background-color: #ffffff; }
+#photo { width: 40px; height: 40px; border-radius: 8px; transition: width 2s, height 2s; border: 2px solid #8da9ff; }
+table { margin: 20px auto; background-color: #202e55; color: #f2f4ff; border: 1px solid #6479ad; border-radius: 8px; padding: 10px; }
+caption { font-size: 22px; font-weight: bold; margin-bottom: 10px; color: #f6d98b; }
+td { padding: 6px; }
+#out { font-size: 20px; font-weight: bold; letter-spacing: 3px; color: #f6d98b; }
+button img { width: 16px; height: 16px; vertical-align: middle; }
+nav a { margin: 0 15px; color: #b9d5ff; text-decoration: none; font-weight: bold; }
+td { text-align: left; }
+
+input, select, textarea { background-color: #f4f6ff; color: #17213d; border: 1px solid #8da9ff; border-radius: 4px; padding: 5px; }
+input[type="button"], input[type="submit"], input[type="reset"], button { background-color: #526db3; color: white; border: 1px solid #8da9ff; padding: 6px 12px; cursor: pointer; }
+video{
+    width: 200px;height: 100px;
+}
+
+
+
+/* image répétée sur l'axe Y seulement */
+
+
+
