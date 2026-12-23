@@ -34,16 +34,48 @@ function deviner(){
     }
     
 }
-
 function generer(){
     t1=[]
     t2=[]
+    let s =0
+    let somme = 0
     for (let i= 0;i<5;i++){
-        let s=0
-        let ch=""
-        for (let j = 0 ;j<3,j++){
-            ch = ch + 
-        }
-    }
-
+        somme=0
+        t1[i] = ""
+        t2[i] = 0
+        for (let j= 0;j<6;j++){
+            s=Math.round(Math.random())    
+            
+            switch (s){
+                case 0:
+                    t1[i]+=String.fromCharCode(Math.round(Math.random()*25)+65)
+                    break
+                    
+                case 1:
+                    
+                    t1[i]+=String(Math.round(Math.random()*9))
+                    t2[i]+=Number(t1[i][j])
+                    console.log(t1[i][j])
+                    break
+        }}}
+        console.log(t1)
+        console.log(t2)
+        document.getElementById("out").innerHTML = t1[Math.round(Math.random()*4)]
 }
+x=0
+function verifier(){
+    n=0
+    while (n<5 && t1[n]!=document.getElementById("out").value){
+        n++
+    }
+    console.log(t1[n])
+    console.log(t2[n])
+    if (t2[n]!=document.getElementById("result").value){
+        x++
+    if (x==3){
+        document.getElementById("Vérifier").disabled = true
+    }
+    }
+}
+    
+

@@ -1,4 +1,4 @@
-body, body#accueil { background-color: #9caf9f; color: #1f2b22; }
+body, body#accueil { background-image: url("fond_etoiles.png");background-repeat: repeat-y; color: #1f2b22; }
 header, nav, footer, aside, table {  text-align: center; padding: 8px; border: 1px solid #465783; background-color: #202e55; color: #f6d98b; background-color: #e3eadf; color: #1f2b22; }
 h1, caption, #out, nav a { color: #6b5200; }
 h1{
@@ -39,7 +39,7 @@ aside {
 }
 footer { clear: both; }
 iframe { width: 100%; height: 600px; border: 1px solid #465783; background-color: #ffffff; }
-#photo { width: 40px; height: 40px; border-radius: 8px; transition: width 2s, height 2s; border: 2px solid #8da9ff; }
+#a { width: 40px; height: 40px; border-radius: 8px; transition: width 2s, height 2s; border: 2px solid #8da9ff; }
 table { margin: 20px auto; background-color: #202e55; color: #f2f4ff; border: 1px solid #6479ad; border-radius: 8px; padding: 10px; }
 caption { font-size: 22px; font-weight: bold; margin-bottom: 10px; color: #f6d98b; }
 td { padding: 6px; }
